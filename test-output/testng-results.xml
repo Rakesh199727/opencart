@@ -2,24 +2,24 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-08-07T23:51:13 IST" name="Suite" finished-at="2026-08-07T23:51:16 IST" duration-ms="2983">
+  <suite started-at="2026-08-08T00:28:13 IST" name="Default suite" finished-at="2026-08-08T00:28:19 IST" duration-ms="5759">
     <groups>
     </groups>
-    <test started-at="2026-08-07T23:51:13 IST" name="Test" finished-at="2026-08-07T23:51:16 IST" duration-ms="2983">
+    <test started-at="2026-08-08T00:28:13 IST" name="Default test" finished-at="2026-08-08T00:28:19 IST" duration-ms="5759">
       <class name="tests.RegisterFeature">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.RegisterFeature@1bb5a082]" started-at="2026-08-07T23:51:13 IST" name="setUp" finished-at="2026-08-07T23:51:15 IST" duration-ms="2248" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.RegisterFeature@1bb5a082]" started-at="2026-08-08T00:28:13 IST" name="setUp" finished-at="2026-08-08T00:28:17 IST" duration-ms="4531" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="registerIsWorking()[pri:0, instance:tests.RegisterFeature@1bb5a082]" started-at="2026-08-07T23:51:15 IST" name="registerIsWorking" finished-at="2026-08-07T23:51:15 IST" duration-ms="460" status="PASS">
+        <test-method signature="verifyUserIsNavigatedToRegisterPage()[pri:0, instance:tests.RegisterFeature@1bb5a082]" started-at="2026-08-08T00:28:17 IST" name="verifyUserIsNavigatedToRegisterPage" finished-at="2026-08-08T00:28:18 IST" duration-ms="862" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- registerIsWorking -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegisterFeature@1bb5a082]" started-at="2026-08-07T23:51:15 IST" name="tearDown" finished-at="2026-08-07T23:51:16 IST" duration-ms="230" status="PASS">
+        </test-method> <!-- verifyUserIsNavigatedToRegisterPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegisterFeature@1bb5a082]" started-at="2026-08-08T00:28:18 IST" name="tearDown" finished-at="2026-08-08T00:28:19 IST" duration-ms="322" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.RegisterFeature -->
-    </test> <!-- Test -->
-  </suite> <!-- Suite -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>
