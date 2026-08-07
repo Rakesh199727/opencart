@@ -10,7 +10,7 @@ import utilities.ConfigReader;
 
 public class BaseTest {
 	
-	WebDriver driver;
+	protected WebDriver driver;
 	
 	@BeforeMethod
 	public void setUp()
