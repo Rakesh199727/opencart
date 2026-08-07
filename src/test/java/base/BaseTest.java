@@ -5,6 +5,7 @@ import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 
 import driver.DriverFactory;
+import utilities.ConfigReader;
 
 
 public class BaseTest {
@@ -17,7 +18,7 @@ public class BaseTest {
 		DriverFactory.initDriver();
 		driver = DriverFactory.getDriver();
 		driver.manage().window().maximize();
-		driver.get("https://www.google.com/");
+		driver.get(ConfigReader.getInstance().getProperty("url"));
 	}
 	
 	@AfterMethod
