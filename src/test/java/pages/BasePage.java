@@ -10,8 +10,8 @@ import utilities.ConfigReader;
 
 public class BasePage {
 
-	WebDriver driver;
-	WebDriverWait wait;
+	protected WebDriver driver;
+	protected WebDriverWait wait;
 	
 	public BasePage(WebDriver driver)
 	{

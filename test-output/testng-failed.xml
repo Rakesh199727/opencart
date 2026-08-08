@@ -5,8 +5,8 @@
     <classes>
       <class name="tests.RegisterFeature">
         <methods>
-          <include name="verifyUserIsNavigatedToRegisterPage"/>
           <include name="setUp"/>
+          <include name="differntWaysOfNavigatingToRegisterPage"/>
           <include name="tearDown"/>
         </methods>
       </class> <!-- tests.RegisterFeature -->
